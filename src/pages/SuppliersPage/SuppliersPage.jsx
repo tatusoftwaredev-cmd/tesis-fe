@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import SuppliersList from "../../components/SuppliersPage/SuppliersList";
-import MainLayout from "../../components/Common/MAinLayout";
+import MainLayout from "../../components/Common/MainLayout";
 import { getSuppliers, createSupplier, updateSupplier, deleteSupplier, addProductToSupplier, removeProductFromSupplier} from "../../api/services/suppliersServices";
 import { getProducts } from "../../api/services/productsServices";
 import AddButton from "../../components/Common/AddButton";

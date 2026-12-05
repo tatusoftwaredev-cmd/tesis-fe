@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+html {
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
+}
+
+@theme {
+  /* ==========================================
+     1. PALETA BASE (Tus colores originales)
+     ========================================== */
+  --color-first-blue: #1e304e;
+  --color-second-blue: #253c61;
+  --color-third-blue: #85aba6;
+  --color-fourth-blue: #5b837d;
+
+  --color-first-white: #e7e7e1;
+  --color-second-white: #dddcd9;
+
+  --color-first-gray: #dedee2;
+  --color-second-gray: #979785;
+  --color-third-gray: #b2b2a4;
+  --color-fourth-gray: #dedee2;
+  --color-fifth-gray: #c5c5bb;
+
+  --color-first-terracota: #89562f;
+  --color-second-terracota: #764928;
+
+  /* ==========================================
+     2. ESTRUCTURA GENERAL (Layout y Superficies)
+     ========================================== */
+  --color-app-bg: #e7e7e1;             /* Lienzo principal (first-white) */
+  --color-surface: #ffffff;            /* Tarjetas, tablas y cajas limpias */
+  --color-surface-subtle: #f4f4f1;     /* Zonas internas, filas expandidas */
+  --color-surface-border: #c5c5bb;     /* Bordes de tarjetas y divisores (fifth-gray) */
+  --color-header-bg: #1e304e;          /* Navbar superior y Footer (first-blue) */
+  --color-header-text: #ffffff;        /* Texto e íconos en Header/Footer */
+
+  /* ==========================================
+     3. TIPOGRAFÍA (Jerarquía de Textos)
+     ========================================== */
+  --color-text-primary: #1e304e;       /* Títulos y datos principales (first-blue) */
+  --color-text-secondary: #4a5568;     /* Subtítulos y labels de formularios */
+  --color-text-muted: #717165;         /* Placeholders, ayudas y datos vacíos */
+
+  /* ==========================================
+     4. BOTONES (Acciones del Sistema)
+     ========================================== */
+  --color-main-button: #253c61;        /* Botón principal de acción (second-blue) */
+  --color-main-button-hover: #1e304e;  /* Hover del botón principal (first-blue) */
+  --color-main-button-text: #ffffff;
+
+  --color-accept-button: #5b837d;      /* Confirmar / Guardar / Crear (fourth-blue) */
+  --color-accept-button-hover: #476863;
+  --color-accept-button-text: #ffffff;
+
+  --color-cancel-button: #dedee2;      /* Cancelar / Cerrar / Limpiar (first-gray) */
+  --color-cancel-button-hover: #c5c5bb;
+  --color-cancel-button-text: #1e304e;
+
+  --color-danger-button: #89562f;      /* Eliminar / Anular (first-terracota) */
+  --color-danger-button-hover: #764928;
+  --color-danger-button-text: #ffffff;
+
+  --color-special-button: #85aba6;     /* Procesos especiales: IA / Liquidar (third-blue) */
+  --color-special-button-hover: #5b837d;
+  --color-special-button-text: #1e304e;
+
+  /* ==========================================
+     5. TABLAS Y LISTADOS
+     ========================================== */
+  --color-table-title-bg: #b2b2a4;     /* Barra de título de tabla (third-gray) */
+  --color-table-title-text: #1e304e;
+  --color-table-header-bg: #c5c5bb;    /* Encabezados de columnas (fifth-gray) */
+  --color-table-header-text: #1e304e;
+  --color-table-row-even: #ffffff;     /* Filas pares */
+  --color-table-row-odd: #f7f7f5;      /* Filas impares */
+  --color-table-row-hover: #eaeae4;    /* Hover sobre fila */
+  --color-table-expanded-bg: #f1f1ec;  /* Contenedor desplegable interno */
+
+   /* Columna especial "Acciones" */
+  --color-table-actions-header-bg: #85aba6;     /* Encabezado "Acciones" (third-blue) */
+  --color-table-actions-header-text: #1e304e;   /* Texto encabezado "Acciones" (first-blue) */
+  --color-table-actions-cell-bg: #edf4f3;       /* Mismo tono pero muy suave para las celdas */
+  --color-table-actions-cell-hover: #dfecea;    /* Hover de la celda de acciones */
+
+  /* ==========================================
+     6. FORMULARIOS E INPUTS
+     ========================================== */
+  --color-input-bg: #ffffff;
+  --color-input-border: #b2b2a4;       /* Borde en reposo (third-gray) */
+  --color-input-focus: #253c61;        /* Borde al enfocar (second-blue) */
+
+  /* ==========================================
+     7. NAVEGACIÓN Y PESTAÑAS (Tabs)
+     ========================================== */
+  --color-tab-active: #253c61;         /* Pestaña seleccionada (second-blue) */
+  --color-tab-inactive: #717165;       /* Pestaña sin seleccionar */
+  --color-tab-hover: #1e304e;          /* Hover en pestaña */
+
+  /* ==========================================
+     8. ESTADOS SEMÁNTICOS (Badges y Alertas)
+     ========================================== */
+  --color-status-success: #2f6b5e;
+  --color-status-success-bg: #e3f1ed;
+
+  --color-status-warning: #89562f;     /* Terracota suave para alertas/pendientes */
+  --color-status-warning-bg: #f6ebe3;
+
+  --color-status-danger: #9b2c2c;
+  --color-status-danger-bg: #fde8e8;
+
+  --color-status-info: #253c61;
+  --color-status-info-bg: #e6ecf5;
+
+  /* ==========================================
+     9. MODALES
+     ========================================== */
+  --color-modal-overlay: rgba(30, 48, 78, 0.55); /* first-blue translúcido */
+  --color-modal-bg: #ffffff;
+  --color-modal-header-border: #dedee2;
+
+  /* ==========================================
+     10. FUENTES
+     ========================================== */
+  --font-calibri: Calibri, sans-serif;
+}

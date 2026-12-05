@@ -4,7 +4,7 @@ import Tabs from "../../components/Common/Tabs";
 import StockList from "../../components/InventoryPage/Stocks/StockList";
 import ProductsList from "../../components/InventoryPage/Products/ProductsList";
 import GroupsList from "../../components/InventoryPage/Groups/GroupsList";
-import MainLayout from "../../components/Common/MAinLayout";
+import MainLayout from "../../components/Common/MainLayout";
 
 import { createProduct, getProducts, updateProduct, deleteProduct } from "../../api/services/productsServices";
 import NewProductModal from "../../components/InventoryPage/Products/NewProductModal";

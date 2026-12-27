@@ -46,7 +46,7 @@ html {
   /* ==========================================
      4. BOTONES (Acciones del Sistema)
      ========================================== */
-  --color-main-button: #253c61;        /* Botón principal de acción (second-blue) */
+  --color-main-button: #5b7583 ;        /* Botón principal de acción (second-blue) */
   --color-main-button-hover: #1e304e;  /* Hover del botón principal (first-blue) */
   --color-main-button-text: #ffffff;
 
@@ -79,9 +79,9 @@ html {
   --color-table-expanded-bg: #f1f1ec;  /* Contenedor desplegable interno */
 
    /* Columna especial "Acciones" */
-  --color-table-actions-header-bg: #85aba6;     /* Encabezado "Acciones" (third-blue) */
-  --color-table-actions-header-text: #1e304e;   /* Texto encabezado "Acciones" (first-blue) */
-  --color-table-actions-cell-bg: #edf4f3;       /* Mismo tono pero muy suave para las celdas */
+  --color-table-actions-header-bg: #8e5035;     /* Encabezado "Acciones" (third-blue) */
+  --color-table-actions-header-text: #ffffff;   /* Texto encabezado "Acciones" (first-blue) */
+  --color-table-actions-cell-bg: #d4a28c;       /* Mismo tono pero muy suave para las celdas */
   --color-table-actions-cell-hover: #dfecea;    /* Hover de la celda de acciones */
 
   /* ==========================================
@@ -104,10 +104,10 @@ html {
   --color-status-success: #2f6b5e;
   --color-status-success-bg: #e3f1ed;
 
-  --color-status-warning: #89562f;     /* Terracota suave para alertas/pendientes */
+  --color-status-warning: #b11231;     /* Terracota suave para alertas/pendientes */
   --color-status-warning-bg: #f6ebe3;
 
-  --color-status-danger: #9b2c2c;
+  --color-status-danger: #673AB7;
   --color-status-danger-bg: #fde8e8;
 
   --color-status-info: #253c61;

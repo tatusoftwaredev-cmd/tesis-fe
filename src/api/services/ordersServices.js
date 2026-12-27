@@ -79,7 +79,7 @@ export const getAiOrderSuggestions = async ({
   if (coverageDays) params.append("coverage_days", coverageDays);
 
   const queryString = params.toString();
-  const url = queryString ? `/orders/ai/suggestions?${queryString}` : "/orders/ai/suggestions";
+  const url = queryString ? `/orders/ai/suggestions?${queryString}` : "/orders/ai/suggestions/";
   const res = await axiosInstance.get(url);
   return res.data;
 };

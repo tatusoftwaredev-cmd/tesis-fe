@@ -38,7 +38,7 @@ const OrdersPage = () => {
         setSuppliers(suppliersData || []);
       }
     } catch (err) {
-      setError(err.response?.data?.error || "Error al cargar datos de pedidos. TEST TEST");
+      setError(err.response?.data?.error || err);
     }
   };
 

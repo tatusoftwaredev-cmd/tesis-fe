@@ -34,7 +34,7 @@ export const getProducts = async () => {
 
 // ================== Gestión de Pedidos ==================
 export const getOrders = async () => {
-  const res = await axiosInstance.get("/orders");
+  const res = await axiosInstance.get("/orders/");
   return res.data;
 };
 

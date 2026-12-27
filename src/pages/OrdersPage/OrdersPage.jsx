@@ -26,21 +26,22 @@ const OrdersPage = () => {
   const loadAllData = async () => {
     setError("");
     try {
-      const ordersData = await getOrders();
-      setOrders(ordersData || []);
+      const [ordersData, groupsData, suppliersData] = await Promise.all([
+        getOrders().catch(() => []),
+        isAdmin ? getGroups().catch(() => []) : Promise.resolve([]),
+        isAdmin ? getSuppliers().catch(() => []) : Promise.resolve([]),
+      ]);
 
-      if (isAdmin) {
-        const [groupsData, suppliersData] = await Promise.all([
-          getGroups(),
-          getSuppliers(),
-        ]);
-        setGroups(groupsData || []);
-        setSuppliers(suppliersData || []);
-      }
+      console.log("Groups recibidos:", groupsData);
+
+      setOrders(Array.isArray(ordersData) ? ordersData : ordersData?.orders || []);
+      setGroups(Array.isArray(groupsData) ? groupsData : groupsData?.groups || []);
+      setSuppliers(Array.isArray(suppliersData) ? suppliersData : suppliersData?.suppliers || []);
     } catch (err) {
-      setError(err.response?.data?.error || err);
+      setError(err.response?.data?.error || "Error al cargar datos de pedidos.");
     }
   };
+
 
   useEffect(() => {
     loadAllData();
@@ -61,8 +62,14 @@ const OrdersPage = () => {
       setTraining(false);
     }
   };
+;
 
-  const pendingCount = orders.filter((o) => o.status === "PENDING").length;
+
+
+ const pendingCount = Array.isArray(orders)
+  ? orders.filter((order) => order.status === "PENDING").length
+  : 0;
+
 
   return (
     <MainLayout>

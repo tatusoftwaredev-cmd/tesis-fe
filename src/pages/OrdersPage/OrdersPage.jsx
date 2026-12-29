@@ -42,7 +42,6 @@ const OrdersPage = () => {
     }
   };
 
-
   useEffect(() => {
     loadAllData();
   }, []);
@@ -54,7 +53,7 @@ const OrdersPage = () => {
     try {
       const res = await trainAiOrderModel(100);
       setTrainResult(
-        `Modelo actualizado (${res.real_orders_used} pedidos reales · MAE: ${res.mean_absolute_error})`
+        `Modelo actualizado (${res.real_orders_used} pedidos reales)`
       );
     } catch (err) {
       setError(err.response?.data?.error || "Error al entrenar el modelo de IA.");
@@ -62,14 +61,10 @@ const OrdersPage = () => {
       setTraining(false);
     }
   };
-;
 
-
-
- const pendingCount = Array.isArray(orders)
-  ? orders.filter((order) => order.status === "PENDING").length
-  : 0;
-
+  const pendingCount = Array.isArray(orders)
+    ? orders.filter((order) => order.status === "PENDING").length
+    : 0;
 
   return (
     <MainLayout>

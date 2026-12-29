@@ -68,7 +68,8 @@ const AiSuggestionsPanel = ({ groups, suppliers, onOrdersCreated }) => {
     try {
       const data = await getAiOrderSuggestions({
         date: targetDate,
-        groupIds: selectedGroups,
+        groupIds: [],
+,
         supplierIds: selectedSuppliers,
         coverageDays,
       });
